@@ -1,2 +1,294 @@
-<h1 style="font-size:500px;">COMING SOON 🤗<h1>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Hoàng Giang</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        /* Dark Mode Styles */
+        body.dark-mode {
+            background: #1a1a1a;
+            color: #e0e0e0;
+        }
+
+        body.dark-mode .section {
+            background: #2d2d2d;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+        }
+
+        body.dark-mode .about-content {
+            color: #b0b0b0;
+        }
+
+        body.dark-mode .coming-soon p {
+            color: #a0a0a0;
+        }
+
+        body.dark-mode .contact-item {
+            background: #3a3a3a;
+        }
+
+        body.dark-mode .contact-item:hover {
+            background: #454545;
+        }
+
+        body.dark-mode footer {
+            color: #999;
+        }
+
+        /* Dark Mode Toggle Button */
+        .dark-mode-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+            z-index: 1000;
+        }
+
+        .dark-mode-toggle:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+        }
+
+        .dark-mode-toggle:active {
+            transform: scale(0.95);
+        }
+
+        body.dark-mode .dark-mode-toggle {
+            background: linear-gradient(135deg, #ffd700 0%, #ff8c00 100%);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        header {
+            text-align: center;
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 15px;
+            margin-bottom: 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .section {
+            background: white;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .section h2 {
+            color: #667eea;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 0.5rem;
+        }
+
+        .about-content {
+            font-size: 1.1rem;
+            color: #555;
+        }
+
+        .coming-soon {
+            text-align: center;
+            padding: 4rem 2rem;
+        }
+
+        .coming-soon h3 {
+            font-size: 2rem;
+            color: #764ba2;
+            margin-bottom: 1rem;
+        }
+
+        .coming-soon p {
+            font-size: 1.1rem;
+            color: #666;
+        }
+
+        .coming-soon .emoji {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+            background: #f9f9f9;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .contact-item:hover {
+            transform: translateX(10px);
+            background: #f0f0f0;
+        }
+
+        .contact-icon {
+            font-size: 1.5rem;
+            margin-right: 1rem;
+            min-width: 40px;
+        }
+
+        .contact-item a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #666;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .section {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
+        <span id="toggleIcon">🌙</span>
+    </button>
+
+    <div class="container">
+        <header>
+            <h1>👋 Hello, I'm Hoàng Giang 🤗</h1>
+            <p> Sigma | Student  </p>
+        </header>
+
+        <div class="section">
+            <h2>📖 About Me</h2>
+            <div class="about-content">
+                <p>Welcome to my personal website! I'm currently learning and developing my skills in programming and many other exciting things.</p>
+                <p style="margin-top: 1rem;">Follow me to stay updated with my latest projects!</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>💼 Projects</h2>
+            <div class="coming-soon">
+                <div class="emoji">🚀</div>
+                <h3>Coming Soon</h3>
+                <p>Exciting projects are being prepared...</p>
+                <p style="margin-top: 0.5rem; font-style: italic;">Stay tuned!</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>📬 Contact</h2>
+
+          
+                <div class="contact-item">
+                    <div class="contact-icon">💼</div>
+                    <div>
+                        <strong>LinkedIn:</strong> 
+                        <a href="https://www.linkedin.com/in/ho%C3%A0ng-giang-6963b53a0" target="_blank">Hoàng Giang</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">✈️</div>
+                    <div>
+                        <strong>Telegram:</strong> 
+                        <a href="https://t.me/kingvon008" target="_blank">Juan Bolsa</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">🐙</div>
+                    <div>
+                        <strong>GitHub:</strong> 
+                        <a href="https://github.com/ImmortalZephyr" target="_blank">𝙏𝙃𝙀 𝘼𝘽𝙎𝙊𝙇𝙐𝙏𝙀</a>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; SEE YOU LATER 🤗</p>
+        </footer>
+    </div>
+
+    <script>
+        // Dark Mode Toggle
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        const toggleIcon = document.getElementById('toggleIcon');
+        const body = document.body;
+
+        // Lưu trạng thái dark mode trong memory
+        let isDarkMode = false;
+
+        darkModeToggle.addEventListener('click', () => {
+            isDarkMode = !isDarkMode;
+            
+            if (isDarkMode) {
+                body.classList.add('dark-mode');
+                toggleIcon.textContent = '☀️';
+            } else {
+                body.classList.remove('dark-mode');
+                toggleIcon.textContent = '🌙';
+            }
+        });
+    </script>
+</body>
+</html>
