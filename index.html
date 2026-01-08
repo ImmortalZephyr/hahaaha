@@ -46,6 +46,19 @@
             background: #454545;
         }
 
+        body.dark-mode .skills-grid {
+            background: #3a3a3a;
+        }
+
+        body.dark-mode .skill-item {
+            background: #454545;
+        }
+
+        body.dark-mode .timeline-item {
+            background: #3a3a3a;
+            border-left-color: #667eea;
+        }
+
         body.dark-mode footer {
             color: #999;
         }
@@ -84,7 +97,7 @@
         }
 
         .container {
-            max-width: 900px;
+            max-width: 1000px;
             margin: 0 auto;
             padding: 2rem;
         }
@@ -115,6 +128,7 @@
             margin-bottom: 2rem;
             border-radius: 10px;
             box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: background-color 0.3s;
         }
 
         .section h2 {
@@ -128,6 +142,70 @@
         .about-content {
             font-size: 1.1rem;
             color: #555;
+        }
+
+        .about-content p {
+            margin-bottom: 1rem;
+        }
+
+        /* Skills Section */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+            padding: 1.5rem;
+            background: #f9f9f9;
+            border-radius: 8px;
+        }
+
+        .skill-item {
+            text-align: center;
+            padding: 1rem;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .skill-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .skill-item .skill-icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .skill-item .skill-name {
+            font-weight: 600;
+            color: #667eea;
+        }
+
+        /* Timeline Section */
+        .timeline {
+            position: relative;
+            padding-left: 2rem;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            background: #f9f9f9;
+            border-left: 4px solid #667eea;
+            border-radius: 8px;
+        }
+
+        .timeline-item h3 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-item .timeline-date {
+            color: #764ba2;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
         }
 
         .coming-soon {
@@ -162,7 +240,7 @@
             padding: 1rem;
             background: #f9f9f9;
             border-radius: 8px;
-            transition: transform 0.3s;
+            transition: transform 0.3s, background-color 0.3s;
         }
 
         .contact-item:hover {
@@ -201,6 +279,10 @@
             .section {
                 padding: 1.5rem;
             }
+
+            .skills-grid {
+                grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            }
         }
     </style>
 </head>
@@ -222,6 +304,23 @@
                 <p style="margin-top: 1rem;">Follow me to stay updated with my latest projects!</p>
             </div>
         </div>
+
+        <div class="section">
+            <h2>🎓 Education & Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>🎓 Student</h3>
+                    <div class="timeline-date">Present</div>
+                    <p>Currently pursuing my education while developing practical skills in technology.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>💡 Self-Learning Journey</h3>
+                    <div class="timeline-date">Ongoing</div>
+                    <p>Continuously learning through online courses, projects, and hands-on experience with modern technologies.</p>
+                </div>
+            </div>
+        </div>
+
 
         <div class="section">
             <h2>💼 Projects</h2>
